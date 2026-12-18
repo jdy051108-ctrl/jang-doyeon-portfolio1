@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>장도연 | Interior Architecture Portfolio</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"
+  />
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap"
+  />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/header-hero.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+  <link rel="stylesheet" href="css/modal.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <!-- Fixed Top Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="맨 위로 이동">
+        <span class="brand-name">장도연</span>
+        <span class="brand-sub">Interior Architecture</span>
+      </a>
+
+      <nav aria-label="주 메뉴">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">ABOUT</a></li>
+          <li><a href="#works" class="nav-link">WORKS</a></li>
+          <li><a href="#contact" class="nav-link">CONTACT</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section class="hero" id="hero">
+      <img
+        src="images/work1.jpg"
+        alt="장도연 실내건축 포트폴리오 대표 공간"
+        class="hero-bg"
+      />
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <span class="hero-eyebrow">Interior Architecture Portfolio</span>
+        <h1 class="hero-name">장도연</h1>
+        <div class="hero-divider" aria-hidden="true"></div>
+        <p class="hero-slogan">Finding meaning in every detail.</p>
+      </div>
+
+      <a href="#about" class="hero-scroll" aria-label="소개 섹션으로 스크롤">
+        <span>SCROLL</span>
+        <span>↓</span>
+      </a>
+    </section>
+
+    <!-- 2. About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section-header">
+          <div>
+            <span class="section-index">01 · Profile &amp; Tools</span>
+            <h2 class="section-title">ABOUT</h2>
+          </div>
+          <p class="section-kicker">실내건축학 전공 · 공간의 본질과 디테일의 탐구</p>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-col about-col-philosophy">
+            <h3 class="about-subhead">Design Philosophy</h3>
+            <ol class="philosophy-list">
+              <li class="philosophy-item">
+                <span class="philosophy-num">01</span>
+                <p class="philosophy-text">
+                  빛과 동선이 머무는 자리에 사용자의 일상을 섬세하게 담아냅니다.
+                </p>
+              </li>
+              <li class="philosophy-item">
+                <span class="philosophy-num">02</span>
+                <p class="philosophy-text">
+                  재료 본연의 물성과 비례의 균형을 통해 오래도록 편안한 공간을 고민합니다.
+                </p>
+              </li>
+              <li class="philosophy-item">
+                <span class="philosophy-num">03</span>
+                <p class="philosophy-text">
+                  작은 디테일 하나가 공간의 전체 인상을 완성한다는 믿음으로 설계합니다.
+                </p>
+              </li>
+            </ol>
+          </div>
+
+          <div class="about-col about-col-tools">
+            <h3 class="about-subhead">Tools</h3>
+            <ul class="tools-list" aria-label="사용 툴 목록">
+              <li class="tool-row">
+                <div class="tool-top">
+                  <span class="tool-name">AutoCAD</span>
+                  <span class="tool-badge">2D Drafting</span>
+                </div>
+                <p class="tool-desc">평면·입면·단면 및 실시 상세 도면 설계</p>
+              </li>
+              <li class="tool-row">
+                <div class="tool-top">
+                  <span class="tool-name">SketchUp</span>
+                  <span class="tool-badge">3D Modeling</span>
+                </div>
+                <p class="tool-desc">3D 공간 매스 스터디 및 실내 투시도 모델링</p>
+              </li>
+              <li class="tool-row">
+                <div class="tool-top">
+                  <span class="tool-name">Photoshop</span>
+                  <span class="tool-badge">Visualization</span>
+                </div>
+                <p class="tool-desc">프레젠테이션 보드 레이아웃 및 공간 이미지 보정</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Works Section -->
+    <section class="section" id="works">
+      <div class="container">
+        <header class="section-header">
+          <div>
+            <span class="section-index">02 · Selected Projects</span>
+            <h2 class="section-title">WORKS</h2>
+          </div>
+          <p class="section-kicker">대표 작업 3선 · 카드를 클릭하면 상세 자료를 확인할 수 있습니다</p>
+        </header>
+
+        <div class="works-grid">
+          <article
+            class="work-card"
+            data-plate="PROJECT 01 · P실무 프로젝트"
+            data-title="두번째 삶,"
+            data-role="2026.12.18 · 주거 환경 개선 설계 / 현장 조사·공간 계획·발표 자료 제작"
+            data-img="images/work1.jpg"
+            data-desc="2026 P실무 프로젝트로 진행한 윤승진 어르신의 주거 환경 개선 디자인입니다. 처음 어르신의 집을 방문하며 마주한 정갈한 일상의 흔적과 생활 습관을 출발점으로 삼아, 기존의 삶을 존중하면서도 안전하고 편안한 동선을 제안했습니다. 작은 수납과 시선의 흐름까지 세심히 조율해 어르신의 '두번째 삶'이 자연스럽게 이어지는 따뜻한 공간을 설계했습니다."
+            data-pages="23"
+            data-pages-prefix="images/work1-pages/page-"
+            data-pages-ext=".jpg"
+            tabindex="0"
+            role="button"
+            aria-label="두번째 삶, 상세 보기"
+          >
+            <div class="work-thumb">
+              <img src="images/work1.jpg" alt="두번째 삶, 주거 공간 프로젝트" />
+              <div class="work-thumb-fallback">
+                <span class="fallback-code">images/work1.jpg</span>
+                <span class="fallback-note">이미지를 불러올 수 없습니다</span>
+              </div>
+            </div>
+            <div class="work-body">
+              <span class="work-num">Work 01 · Residential</span>
+              <h3 class="work-title">두번째 삶,</h3>
+              <p class="work-desc">
+                어르신의 일상과 동선을 존중하여 안전하고 따뜻한 주거 환경을 제안한 실무 프로젝트.
+              </p>
+              <div class="work-foot">
+                <span>2026.12.18 · 23 Pages</span>
+                <span>상세 보기 ↗</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="work-card"
+            data-plate="PROJECT 02 · 브랜드 공간 제안서"
+            data-title="요시다포터 제안서 — 포터 진단실"
+            data-role="2026.11.19 · 브랜드 공간 디자인 / 컨셉 기획·도면 설계·3D 모델링·제안서 구성"
+            data-img="images/work2.jpg"
+            data-desc="요시다포터(YOSHIDA PORTER)의 브랜드 가치를 공간으로 풀어낸 'MONOMA in PORTER · 포터 진단실' 공간 제안서입니다. 브랜드 및 대지 분석부터 컨셉, 평면·단면·아이소메트릭, 마감 재료 계획까지 전 과정을 체계적으로 담아냈습니다. 따뜻한 목재 루버와 패브릭 천장, 한지 창호의 질감을 조율해 가방의 물성과 브랜드의 장인정신을 온전히 경험할 수 있는 공간을 제안했습니다."
+            data-pages="30"
+            data-pages-prefix="images/work2-pages/page-"
+            data-pages-ext=".jpg"
+            tabindex="0"
+            role="button"
+            aria-label="요시다포터 제안서 상세 보기"
+          >
+            <div class="work-thumb">
+              <img src="images/work2.jpg" alt="요시다포터 공간 제안서" />
+              <div class="work-thumb-fallback">
+                <span class="fallback-code">images/work2.jpg</span>
+                <span class="fallback-note">이미지를 불러올 수 없습니다</span>
+              </div>
+            </div>
+            <div class="work-body">
+              <span class="work-num">Work 02 · Brand Space</span>
+              <h3 class="work-title">요시다포터 제안서</h3>
+              <p class="work-desc">
+                목재 루버와 패브릭 천장, 한지 창호의 물성으로 브랜드 장인정신을 담아낸 공간 제안서.
+              </p>
+              <div class="work-foot">
+                <span>2026.11.19 · 30 Pages</span>
+                <span>상세 보기 ↗</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="work-card"
+            data-plate="PROJECT 03 · EXHIBITION PANEL"
+            data-title="A Garden Holding the Seasons"
+            data-role="2026.7.8 · 명동 공간 리노베이션 / 공간 기획·다이어그램·투시도·전시 패널 디자인"
+            data-img="images/work3.jpg"
+            data-desc="명동의 분주한 상업적 흐름과 명동성당의 고요한 경계 사이에서 계절이 머무는 정원을 제안한 공간 프로젝트입니다. 백자(White Porcelain)의 비움과 절제의 미학에서 영감을 받아, 공간 자체가 꽃과 사람의 감정을 담는 그릇이 되도록 계획했습니다. 꽃을 고르고, 머물고, 남기며, 기억하는 네 가지 공간 시퀀스를 통해 빠르게 소비되는 계절을 오래 기억되는 경험의 시간으로 전환했습니다."
+            data-pages="1"
+            data-pages-prefix="images/work3-pages/page-"
+            data-pages-ext=".jpg"
+            tabindex="0"
+            role="button"
+            aria-label="A Garden Holding the Seasons 상세 보기"
+          >
+            <div class="work-thumb">
+              <img src="images/work3.jpg" alt="A Garden Holding the Seasons 공간 투시도" />
+              <div class="work-thumb-fallback">
+                <span class="fallback-code">images/work3.jpg</span>
+                <span class="fallback-note">이미지를 불러올 수 없습니다</span>
+              </div>
+            </div>
+            <div class="work-body">
+              <span class="work-num">Work 03 · Cultural Space</span>
+              <h3 class="work-title">A Garden Holding the Seasons</h3>
+              <p class="work-desc">
+                명동의 경계에서 비움과 절제의 미학으로 계절의 경험을 담아낸 플라워 공간 프로젝트.
+              </p>
+              <div class="work-foot">
+                <span>2026.7.8 · Panel</span>
+                <span>상세 보기 ↗</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <header class="section-header">
+          <div>
+            <span class="section-index">03 · Get In Touch</span>
+            <h2 class="section-title">CONTACT</h2>
+          </div>
+          <p class="section-kicker">협업 및 프로젝트 문의</p>
+        </header>
+
+        <div class="contact-grid">
+          <div class="contact-left">
+            <p class="contact-statement">
+              공간에 대한 깊은 고민과<br />
+              새로운 협업의 대화를 기다립니다.
+            </p>
+            <p class="contact-note">
+              포트폴리오 문의 및 프로젝트 제안은 이메일 또는 인스타그램으로 편하게 연락 주세요.
+            </p>
+          </div>
+
+          <div class="contact-right">
+            <div class="contact-row">
+              <span class="contact-channel">E-MAIL</span>
+              <div class="contact-value">
+                <a href="mailto:jdy051108@naver.com" class="contact-link">
+                  jdy051108@naver.com
+                </a>
+                <button
+                  type="button"
+                  class="copy-btn"
+                  id="copyEmailBtn"
+                  data-email="jdy051108@naver.com"
+                >
+                  COPY
+                </button>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-channel">INSTAGRAM</span>
+              <div class="contact-value">
+                <!-- 본인 인스타그램 프로필 URL로 href를 수정해 사용하세요 -->
+                <a
+                  href="https://www.instagram.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-link"
+                >
+                  Instagram ↗
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> 장도연 · Interior Architecture Portfolio</span>
+      <span class="footer-slogan">Finding meaning in every detail.</span>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="lightbox-dialog" id="lightboxDialog">
+      <div class="lightbox-head">
+        <div>
+          <p class="lightbox-meta" id="lightboxMeta"></p>
+          <h3 class="lightbox-title" id="lightboxTitle"></h3>
+          <p class="lightbox-role" id="lightboxRole"></p>
+        </div>
+        <div class="lightbox-head-actions">
+          <span class="slide-counter" id="slideCounter" hidden>01 / 23</span>
+          <button type="button" class="lightbox-close" id="lightboxClose" aria-label="닫기">×</button>
+        </div>
+      </div>
+
+      <div class="lightbox-body" id="lightboxBody">
+        <img src="" alt="" class="lightbox-hero-img" id="lightboxImg" />
+
+        <div class="lightbox-detail-box">
+          <p class="lightbox-detail-label">Project Overview</p>
+          <p class="lightbox-desc" id="lightboxDesc"></p>
+        </div>
+
+        <div class="slides-divider" id="slidesDivider" hidden>
+          <span>Presentation Slides · Scroll View</span>
+          <span id="slidesCountLabel"></span>
+        </div>
+
+        <div class="slide-gallery" id="slideGallery" hidden></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/navigation.js"></script>
+  <script src="js/works-modal.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

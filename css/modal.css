@@ -1,0 +1,193 @@
+/* ── Lightbox Modal (Project Details & Presentation Pages) ── */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 500;
+  background-color: rgba(18, 21, 19, 0.72);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+.lightbox.open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.lightbox-dialog {
+  width: 100%;
+  max-width: 920px;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background-color: var(--bg-page);
+  border: 1px solid var(--rule-strong);
+  padding: 26px 32px 28px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
+}
+
+.lightbox-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 18px;
+  border-bottom: 2px solid var(--ink-primary);
+  margin-bottom: 20px;
+  flex-shrink: 0;
+}
+
+.lightbox-head-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.slide-counter {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--accent-green);
+  padding: 7px 12px;
+  border: 1px solid var(--rule-strong);
+  background-color: var(--accent-green-tint);
+}
+
+.lightbox-close {
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--rule-strong);
+  color: var(--ink-primary);
+  font-size: 1.25rem;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.lightbox-close:hover {
+  background-color: var(--accent-green);
+  border-color: var(--accent-green);
+  color: #ffffff;
+}
+
+.lightbox-meta {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-green);
+  margin-bottom: 6px;
+}
+
+.lightbox-title {
+  font-size: 1.55rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--ink-primary);
+  margin-bottom: 6px;
+}
+
+.lightbox-role {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--accent-walnut);
+}
+
+.lightbox-body {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 4px;
+  scroll-behavior: smooth;
+}
+
+.lightbox-hero-img {
+  width: 100%;
+  max-height: 54vh;
+  object-fit: contain;
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--rule);
+  margin-bottom: 20px;
+}
+
+.lightbox-detail-box {
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--rule);
+  padding: 20px 24px;
+  margin-bottom: 24px;
+}
+
+.lightbox-detail-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent-green);
+  margin-bottom: 8px;
+}
+
+.lightbox-desc {
+  font-size: 0.95rem;
+  color: var(--ink-primary);
+  line-height: 1.85;
+  word-break: keep-all;
+}
+
+.slides-divider {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  padding: 12px 0 14px;
+  border-top: 1px solid var(--rule-strong);
+}
+
+.slides-divider[hidden],
+.slide-counter[hidden],
+.slide-gallery[hidden] {
+  display: none;
+}
+
+.slide-gallery {
+  background-color: #f1f2f0;
+  border: 1px solid var(--rule);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.slide-card {
+  background-color: var(--bg-page);
+  border: 1px solid var(--rule-strong);
+}
+
+.slide-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.slide-page-badge {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 14px;
+  border-top: 1px solid var(--rule);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--ink-muted);
+}

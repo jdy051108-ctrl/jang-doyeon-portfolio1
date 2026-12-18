@@ -1,0 +1,81 @@
+/* ── Responsive Breakpoints ── */
+@media (max-width: 980px) {
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-col-philosophy {
+    padding-right: 0;
+    border-right: none;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .about-col-tools {
+    padding-left: 0;
+  }
+
+  .contact-left {
+    padding: 36px 0;
+    border-right: none;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .contact-row {
+    padding: 26px 0;
+  }
+
+  .works-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 680px) {
+  :root {
+    --nav-height: 62px;
+  }
+
+  .container {
+    padding: 0 20px;
+  }
+
+  .brand-sub {
+    display: none;
+  }
+
+  .nav-list {
+    gap: 18px;
+  }
+
+  .nav-link {
+    font-size: 0.7rem;
+    letter-spacing: 0.12em;
+  }
+
+  .section {
+    padding: 76px 0;
+  }
+
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 36px;
+  }
+
+  .about-col {
+    padding: 32px 0;
+  }
+
+  .works-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lightbox {
+    padding: 14px;
+  }
+
+  .lightbox-dialog {
+    padding: 20px;
+  }
+}
